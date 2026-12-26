@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Installed copies of Peanutbox read this file once a day. `asc publish` adds each version below the items line, newest first. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+	<channel>
+		<title>Peanutbox</title>
+		<link>https://raw.githubusercontent.com/max1874/peanutbox-releases/main/appcast.xml</link>
+		<description>New versions of Peanutbox for Mac</description>
+		<language>en</language>
+		<!-- items -->
+	</channel>
+</rss>
