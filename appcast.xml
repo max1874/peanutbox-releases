@@ -7,5 +7,16 @@
 		<description>New versions of Peanutbox for Mac</description>
 		<language>en</language>
 		<!-- items -->
+		<item>
+			<title>1.3.0</title>
+			<pubDate>Sat, 26 Dec 2026 12:58:18 GMT</pubDate>
+			<sparkle:version>16</sparkle:version>
+			<sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+			<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+			<description><![CDATA[The first public version.
+
+第一个公开版本。]]></description>
+			<enclosure url="https://github.com/max1874/peanutbox-releases/releases/download/v1.3.0/Peanutbox-1.3.0.zip" length="7496063" type="application/octet-stream" sparkle:edSignature="UsXPaO3bCd/cmHJij7Iv+oTkuU1GqHXGv9C9TmBbIl8gVQg4Oww6/eO4kZvO3uqI+xYTEdYkqw1/ABXEiypPBA=="/>
+		</item>
 	</channel>
 </rss>
